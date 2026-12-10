@@ -39,4 +39,4 @@ Open `index.html`. That is all.
 
 ## Author
 
-Islam Fouda — web and app development, Egypt.
+Eslam Karam — web and app development, Egypt.
