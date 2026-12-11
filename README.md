@@ -2,7 +2,7 @@
 
 A booking system for clinics, salons and any business that works on time slots. Runs entirely in the browser: no server, no account, no monthly fee.
 
-**Live demo:** https://jamesronaldo4711-pixel.github.io/mawid-booking/
+**Live demo:** https://eslamkaram-eg.github.io/mawid-booking/
 
 ## What it does
 
